@@ -64,7 +64,7 @@ export default function App() {
             className={activeContentIndex === 3 ? "active" : ""}
             onClick={() => setActiveContentIndex(3)}
           >
-            Reaact js vs vannila js
+            React js vs vanilla js
           </button>
         </menu>
         <div id="tab-content">
